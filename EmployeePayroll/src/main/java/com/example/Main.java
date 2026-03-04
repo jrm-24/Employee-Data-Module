@@ -55,12 +55,12 @@ public class Main {
 
     private static void processEmployee(Employee employee) {
 
-        System.out.println("Employee Number: " + employee.getEmployeeNumber());
-        System.out.println("Name: " + employee.getName());
-        System.out.println("Birthday: " + employee.getBirthday());
-        System.out.println("Hourly Rate: " + employee.getHourlyRate());
+        //System.out.println("Employee Number: " + employee.getEmployeeNumber());
+        //System.out.println("Name: " + employee.getName());
+        //System.out.println("Birthday: " + employee.getBirthday());
+        //System.out.println("Hourly Rate: " + employee.getHourlyRate());
 
-        System.out.println("-------------------------------");
+        //System.out.println("-------------------------------");
     }
 
     // Employee Class
